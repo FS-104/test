@@ -1,0 +1,16 @@
+.simple-shape {
+    display: inline-block;
+}
+
+.simple-shape__circle {
+    width: 80px;
+    height: 80px;
+    background: #39b54a;
+    border-radius: 50%;
+}
+
+.simple-shape__square {
+    width: 80px;
+    height: 80px;
+    background: #e53935;
+}
